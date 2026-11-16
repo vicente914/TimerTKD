@@ -4,3 +4,26 @@
     box-sizing: border-box;
 }
 
+body{
+    background-color: rgb(40, 40, 41);
+    color: rgb(214, 214, 226);
+}
+
+/*-------------------------------------------------------------
+--------------------- ESTILOS/MAQUETACIÓN DE MAIN---------------------------------------
+---------------------------------------------------------------*/
+main{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#roundConfiguracion{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.configuracion{
+    
+}
