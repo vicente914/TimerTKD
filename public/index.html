@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TimerTKD Sierra Nevada</title>
     <link rel="stylesheet" href="./styles/style.css">
+    <script defer src="./scripts/index.js"></script>
 </head>
 <body>
     <main>
@@ -13,38 +14,39 @@
             <div class="configuracion">
                 <h3>Rounds</h3>
                 <div class="datosConfiguracion">
-                    <button type="button" class="menos">-</button>
+                    <button type="button" class="menos" data-campo="rounds" data-paso="-1">-</button>
                     <div id="numeroRounds"></div>
-                    <button type="button" class="mas">+</button>
+                    <button type="button" class="mas" data-campo="rounds" data-paso="1">+</button>
                 </div>
             </div>
 
             <div class="configuracion">
                 <h3>Duración del round</h3>
                 <div class="datosConfiguracion">
-                    <button type="button" class="menos">-</button>
+                    <button type="button" class="menos" data-campo="duracion" data-paso="-15">-</button>
                     <div id="duracionRounds"></div>
-                    <button type="button" class="mas">+</button>
+                    <button type="button" class="mas" data-campo="duracion" data-paso="15">+</button>
                 </div>
             </div>
 
             <div class="configuracion">
                 <h3>Duración del round</h3>
                 <div class="datosConfiguracion">
-                    <button type="button" class="menos">-</button>
+                    <button type="button" class="menos" data-campo="descanso" data-paso="-5">-</button>
                     <div id="descanso"></div>
-                    <button type="button" class="mas">+</button>
+                    <button type="button" class="mas" data-campo="descanso" data-paso="5">+</button>
                 </div>
             </div>
             
             <div class="configuracion">
                 <h3>Duración del round</h3>
                 <div class="datosConfiguracion">
-                    <button type="button" class="menos">-</button>
+                    <button type="button" class="menos" data-campo="preparacion" data-paso="-5">-</button>
                     <div id="preparacion"></div>
-                    <button type="button" class="mas">+</button>
+                    <button type="button" class="mas" data-campo="preparacion" data-paso="5">+</button>
                 </div>
             </div>
+            <button type="button" id="empezar">Empezar</button>
         </div>
     </main>
 </body>
