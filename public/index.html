@@ -10,45 +10,60 @@
 </head>
 <body>
     <main>
-        <h1>TimerTKD rounds</h1>
-        <div id="roundConfiguracion">
-            <div class="configuracion">
-                <h3>Rounds</h3>
-                <div class="datosConfiguracion">
-                    <button type="button" class="menos" data-campo="rounds" data-paso="-1">-</button>
-                    <div id="numeroRounds"></div>
-                    <button type="button" class="mas" data-campo="rounds" data-paso="1">+</button>
+        <section id="pantallaAjustes">
+            <h1>TimerTKD rounds</h1>
+            <div id="roundConfiguracion">
+                <div class="configuracion">
+                    <h3>Rounds</h3>
+                    <div class="datosConfiguracion">
+                        <button type="button" class="menos" data-campo="rounds" data-paso="-1">-</button>
+                        <div id="numeroRounds"></div>
+                        <button type="button" class="mas" data-campo="rounds" data-paso="1">+</button>
+                    </div>
                 </div>
-            </div>
 
-            <div class="configuracion">
-                <h3>Duración del round</h3>
-                <div class="datosConfiguracion">
-                    <button type="button" class="menos" data-campo="duracion" data-paso="-15">-</button>
-                    <div id="duracionRounds"></div>
-                    <button type="button" class="mas" data-campo="duracion" data-paso="15">+</button>
+                <div class="configuracion">
+                    <h3>Duración del round</h3>
+                    <div class="datosConfiguracion">
+                        <button type="button" class="menos" data-campo="duracion" data-paso="-15">-</button>
+                        <div id="duracionRounds"></div>
+                        <button type="button" class="mas" data-campo="duracion" data-paso="15">+</button>
+                    </div>
                 </div>
-            </div>
 
-            <div class="configuracion">
-                <h3>Descanso</h3>
-                <div class="datosConfiguracion">
-                    <button type="button" class="menos" data-campo="descanso" data-paso="-5">-</button>
-                    <div id="descanso"></div>
-                    <button type="button" class="mas" data-campo="descanso" data-paso="5">+</button>
+                <div class="configuracion">
+                    <h3>Descanso</h3>
+                    <div class="datosConfiguracion">
+                        <button type="button" class="menos" data-campo="descanso" data-paso="-5">-</button>
+                        <div id="descanso"></div>
+                        <button type="button" class="mas" data-campo="descanso" data-paso="5">+</button>
+                    </div>
                 </div>
-            </div>
-            
-            <div class="configuracion">
-                <h3>Duración del round</h3>
-                <div class="datosConfiguracion">
-                    <button type="button" class="menos" data-campo="preparacion" data-paso="-5">-</button>
-                    <div id="preparacion"></div>
-                    <button type="button" class="mas" data-campo="preparacion" data-paso="5">+</button>
+                
+                <div class="configuracion">
+                    <h3>Duración del round</h3>
+                    <div class="datosConfiguracion">
+                        <button type="button" class="menos" data-campo="preparacion" data-paso="-5">-</button>
+                        <div id="preparacion"></div>
+                        <button type="button" class="mas" data-campo="preparacion" data-paso="5">+</button>
+                    </div>
                 </div>
+                <button type="button" id="empezar">Empezar</button>
             </div>
-            <button type="button" id="empezar">Empezar</button>
-        </div>
+        </section>
+
+        
+        <section id="pantallaTimer" class="oculta">
+            <div>
+                <h2 id="fase"></h2>
+                <p id="roundActual"></p>
+            </div>
+            <div id="tiempo">00:00</div>
+            <div class="controles">
+                <button type="button" id="pausar">Pausar</button>
+                <button type="button" id="salir">Salir</button>
+            </div>
+        </section>
     </main>
 </body>
 </html>
