@@ -17,16 +17,22 @@ main{
     flex-direction: column;
     gap: 20px;
 
-    margin: 20px;
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+#pantallaAjustes{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
 }
 
 /*Contiene cada contenedor de la configuracion*/
 #roundConfiguracion{
     display: flex;
     flex-direction: column;
-    gap: 50px;
-    
-    
+    gap: 20px;
 }
 
 /*Contenedor con la configuracion de un apartado*/
@@ -34,6 +40,7 @@ main{
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 10px;
 
     border: none;
     border-radius: 15px;
@@ -60,6 +67,7 @@ main{
 
     width: 50px;
     height: 50px;
+    flex-shrink: 0;    /* evita que se aplasten en móviles estrechos */
 
     border: none;
     border-radius: 50%;
@@ -98,4 +106,104 @@ main{
     align-self: center;
     font-size: 1.4rem;
     font-weight: bold;
+}
+
+/*-------------------------------------------------------------
+--------------------- PANTALLA DEL CRONÓMETRO -----------------
+---------------------------------------------------------------*/
+/* Ocupa toda la pantalla, por encima de lo demás */
+#pantallaTimer{
+    position: fixed;
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 30px 20px;
+    text-align: center;
+}
+
+/* Colores según la fase */
+#pantallaTimer.preparacion{ background-color: rgb(166, 118, 0); }
+#pantallaTimer.combate{ background-color: rgb(14, 125, 40); }
+#pantallaTimer.descanso{ background-color: rgb(170, 40, 40); }
+#pantallaTimer.terminado{ background-color: rgb(40, 85, 140); }
+
+#fase{
+    font-size: 2.5rem;
+}
+
+#roundActual{
+    font-size: 1.4rem;
+}
+
+#tiempo{
+    font-size: min(30vw, 45vh);   /* crece con la pantalla */
+    font-weight: bold;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;   /* los números no "bailan" */
+}
+
+.controles{
+    display: flex;
+    gap: 15px;
+    width: 100%;
+    max-width: 480px;
+}
+
+.controles button{
+    flex: 1;
+    padding: 20px 10px;
+
+    border: none;
+    border-radius: 15px;
+
+    background-color: rgba(0, 0, 0, 0.35);
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+/* Va al final para que gane a los demás display */
+.oculta{
+    display: none !important;
+}
+
+/*-------------------------------------------------------------
+--------------------- AJUSTES PARA MÓVILES --------------------
+---------------------------------------------------------------*/
+body{
+    font-family: system-ui, sans-serif;
+}
+
+.configuracion{
+    padding: 14px;
+}
+
+.configuracion h3{
+    font-size: 1rem;
+}
+
+.datosConfiguracion{
+    gap: 6px;
+}
+
+#numeroRounds,
+#duracionRounds,
+#descanso,
+#preparacion {
+    min-width: 62px;
+}
+
+/* Móviles muy pequeños */
+@media (max-width: 340px){
+    .mas,
+    .menos{
+        width: 40px;
+        height: 40px;
+    }
 }
