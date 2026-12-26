@@ -7,7 +7,7 @@ const ARCHIVOS = [
     './styles/style.css',
     './scripts/index.js',
     './manifest.json',
-    './img/icon.svg',
+    './img/logo.png',
     './img/icon-192.png',
     './img/icon-512.png'
 ];
